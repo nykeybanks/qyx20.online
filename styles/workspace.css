@@ -68,6 +68,7 @@
 .launch-strip > a > svg:last-child { margin-left: auto; color: var(--foreground-muted); }
 .launch-strip > a > span { display: flex; flex-direction: column; gap: 9px; }
 .launch-strip strong { font-size: 15px; font-weight: 500; }
+.launch-strip img { display: block; width: auto; max-width: 100%; height: 20px; object-fit: contain; object-position: left center; }
 .launch-strip small { font-family: var(--font-qyx-body); font-size: 11px; color: var(--foreground-muted); line-height: 1.6; }
 .launch-strip > a > span > span { display: flex; align-items: center; gap: 8px; color: var(--qyx-champagne); font-size: 10px; }
 .launch-strip > a:hover { background: var(--surface-elevated); }

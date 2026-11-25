@@ -338,7 +338,7 @@ html[data-motion="reduced"] .product-card:hover { transform: none; }
   .app-shell { grid-template-columns: minmax(0, 1fr); }
   .sidebar { display: none; }
   .mobile-menu-button { display: inline-flex; }
-  .breadcrumb-icon { display: none; }
+  .breadcrumb-icon { display: inline-block; width: 20px; height: 20px; }
   .topbar { min-height: 64px; padding: 0 22px; }
   .breadcrumb { gap: 10px; }
   .workspace-content { padding: 25px 28px 0; }
