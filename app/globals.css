@@ -88,7 +88,7 @@ kbd { display: inline-flex; align-items: center; justify-content: center; gap: 3
 .hero-copy { position: relative; z-index: 1; padding: 32px 0 27px 32px; }
 .hero-copy > .eyebrow { display: flex; align-items: center; gap: 9px; font-size: 8px; }
 .label-line { width: 19px; height: 1px; background: var(--accent); }
-.hero-copy h2 { margin: 21px 0 17px; color: var(--qyx-platinum); font-family: var(--font-qyx-display); font-size: clamp(23px, 2.5vw, 36px); font-weight: 500; line-height: 1.44; letter-spacing: -.055em; text-wrap: nowrap; }
+.hero-copy h2 { margin: 21px 0 17px; color: var(--qyx-platinum); font-family: var(--font-qyx-display); font-size: clamp(23px, 2.5vw, 36px); font-weight: 500; line-height: 1.44; letter-spacing: -.055em; text-wrap: balance; }
 .hero-copy h2 > span { color: var(--qyx-champagne); }
 .hero-copy p { color: var(--foreground-muted); font-size: 13px; line-height: 1.75; }
 .hero-actions { display: flex; align-items: center; gap: 12px; margin: 24px 0 23px; }
