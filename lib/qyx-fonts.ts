@@ -1,9 +1,11 @@
-/* Optional Next.js recipe. No font binaries are distributed in this package. */
-import { Exo_2, Inter, JetBrains_Mono, Orbitron } from "next/font/google";
+import localFont from "next/font/local";
 
-export const qyxDisplay = Orbitron({ subsets: ["latin"], variable: "--font-qyx-display", display: "swap" });
-export const qyxUI = Inter({ subsets: ["latin"], variable: "--font-qyx-ui", display: "swap" });
-export const qyxBody = Exo_2({ subsets: ["latin"], variable: "--font-qyx-body", display: "swap" });
-export const qyxMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-qyx-mono", display: "swap" });
+export const qyxTrademark = localFont({
+  src: "./fonts/QYXTrademarkDisplay-Variable.woff2",
+  variable: "--font-qyx-trademark",
+  weight: "600 900",
+  style: "normal",
+  display: "swap",
+});
 
-export const qyxFontVariables = `${qyxDisplay.variable} ${qyxUI.variable} ${qyxBody.variable} ${qyxMono.variable}`;
+export const qyxFontVariables = qyxTrademark.variable;
